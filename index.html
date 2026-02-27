@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Touble Engine — Solução Digital</title>
+  <meta name="description" content="Touble Engine — Transformamos ideias em soluções digitais de alto impacto. Desenvolvimento web, design UI/UX e marketing digital.">
+  <meta name="keywords" content="Touble Engine, solução digital, desenvolvimento web, design UI/UX, marketing digital">
+  <meta name="author" content="Touble Engine">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Touble Engine — Solução Digital">
+  <meta property="og:description" content="Transformamos ideias em soluções digitais de alto impacto. Desenvolvimento web, design UI/UX e marketing digital.">
+  <meta property="og:image" content="assets/img/primeiro banner.png">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Touble Engine — Solução Digital">
+  <meta name="twitter:description" content="Transformamos ideias em soluções digitais de alto impacto.">
+  <meta name="twitter:image" content="assets/img/primeiro banner.png">
+
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div class="loader" id="loader">
+    <img src="assets/img/icon.svg" alt="" class="loader__icon">
+    <div class="loader__bar">
+      <div class="loader__progress"></div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header__container">
+      <a href="#" class="header__logo">
+        <img src="assets/img/icon.svg" alt="Touble Engine">
+      </a>
+      <nav class="header__nav" id="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="pages/servicos.html">Serviços</a>
+        <a href="pages/vitrine.html">Vitrine</a>
+        <a href="#contato">Contato</a>
+        <a href="#contato" class="header__cta">Fale Conosco</a>
+      </nav>
+      <button class="header__toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO CINEMATOGRÁFICO -->
+  <section class="hero" id="inicio">
+    <!-- Canvas de partículas -->
+    <canvas class="hero__canvas" id="heroCanvas"></canvas>
+    <!-- Gradiente aurora animado -->
+    <div class="hero__aurora"></div>
+    <!-- Grid sutil -->
+    <div class="hero__grid"></div>
+    <!-- Vinheta cinematográfica -->
+    <div class="hero__vignette"></div>
+    <!-- Linha de luz horizontal -->
+    <div class="hero__scanline"></div>
+
+    <div class="hero__content">
+      <div class="hero__badge">● SOLUÇÃO DIGITAL</div>
+      <h1 class="hero__title" id="heroTitle">
+        <span class="hero__letter">T</span><span class="hero__letter">O</span><span class="hero__letter">U</span><span class="hero__letter">B</span><span class="hero__letter">L</span><span class="hero__letter">E</span><span class="hero__letter">&nbsp;</span><span class="hero__letter hero__letter--accent">E</span><span class="hero__letter hero__letter--accent">n</span><span class="hero__letter hero__letter--accent">g</span><span class="hero__letter hero__letter--accent">i</span><span class="hero__letter hero__letter--accent">n</span><span class="hero__letter hero__letter--accent">e</span>
+      </h1>
+      <div class="hero__line"></div>
+      <p class="hero__subtitle" id="heroSubtitle"></p>
+      <a href="pages/servicos.html" class="hero__btn" id="heroBtn">
+        <span>Conheça nossos serviços</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+    <!-- Scroll indicator -->
+    <div class="hero__scroll">
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre">
+    <div class="section__container">
+      <h2 class="section__title reveal">Sobre nós</h2>
+      <p class="section__subtitle reveal">Somos especialistas em criar experiências digitais que conectam marcas ao seu público.</p>
+
+      <div class="about">
+        <div class="about__text reveal">
+          <p>A <strong>Touble Engine</strong> nasceu com a missão de transformar ideias em soluções digitais reais. Combinamos design, tecnologia e estratégia para entregar projetos que geram resultado.</p>
+          <p>Acreditamos que cada marca tem uma história única — e nossa função é traduzi-la em experiências digitais memoráveis.</p>
+        </div>
+        <div class="about__stats">
+          <div class="stat reveal">
+            <span class="stat__number">50+</span>
+            <span class="stat__label">Projetos entregues</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__number">30+</span>
+            <span class="stat__label">Clientes satisfeitos</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__number">3+</span>
+            <span class="stat__label">Anos de experiência</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__number">100%</span>
+            <span class="stat__label">Comprometimento</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS (preview com link para página) -->
+  <section class="section section--dark" id="servicos">
+    <div class="section__container">
+      <h2 class="section__title reveal">Nossos Serviços</h2>
+      <p class="section__subtitle reveal">Soluções completas para sua presença digital.</p>
+      <div class="cards">
+        <div class="card reveal">
+          <div class="card__icon-svg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/></svg>
+          </div>
+          <h3 class="card__title">Desenvolvimento Web</h3>
+          <p class="card__text">Sites e aplicações modernas, responsivas e otimizadas para performance.</p>
+          <div class="card__shine"></div>
+        </div>
+        <div class="card reveal">
+          <div class="card__icon-svg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3 class="card__title">Design UI/UX</h3>
+          <p class="card__text">Interfaces intuitivas que proporcionam a melhor experiência ao usuário.</p>
+          <div class="card__shine"></div>
+        </div>
+        <div class="card reveal">
+          <div class="card__icon-svg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          </div>
+          <h3 class="card__title">Marketing Digital</h3>
+          <p class="card__text">Estratégias para aumentar a visibilidade e o alcance da sua marca.</p>
+          <div class="card__shine"></div>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:2.5rem;">
+        <a href="pages/servicos.html" class="hero__btn reveal">Ver todos os serviços →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="section" id="depoimentos">
+    <div class="section__container">
+      <h2 class="section__title reveal">O que nossos clientes dizem</h2>
+      <p class="section__subtitle reveal">Feedbacks de quem confiou na Touble Engine.</p>
+      <div class="carousel reveal">
+        <div class="carousel__track" id="carouselTrack">
+          <div class="testimonial">
+            <p class="testimonial__text">"A Touble Engine entregou muito além do esperado. O site ficou incrível e nosso tráfego cresceu 200% em 3 meses."</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">M</div>
+              <div>
+                <strong class="testimonial__name">Marcos Silva</strong>
+                <span class="testimonial__role">CEO, TechVerde</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <p class="testimonial__text">"Profissionais extremamente competentes. O design ficou moderno e a experiência do usuário é impecável."</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">A</div>
+              <div>
+                <strong class="testimonial__name">Ana Oliveira</strong>
+                <span class="testimonial__role">Diretora, Studio AO</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <p class="testimonial__text">"Desde que reformulamos nosso site com a Touble, nossas conversões triplicaram. Recomendo de olhos fechados!"</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">R</div>
+              <div>
+                <strong class="testimonial__name">Rafael Costa</strong>
+                <span class="testimonial__role">Fundador, DigitalFlow</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel__controls">
+          <button class="carousel__btn" id="carouselPrev" aria-label="Anterior">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="carousel__dots" id="carouselDots"></div>
+          <button class="carousel__btn" id="carouselNext" aria-label="Próximo">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section section--alt" id="contato">
+    <div class="section__container">
+      <h2 class="section__title reveal">Entre em contato</h2>
+      <p class="section__subtitle reveal">Vamos conversar sobre o seu projeto.</p>
+      <form class="form reveal" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form__row">
+          <div class="form__group">
+            <label class="form__label" for="nome">Nome</label>
+            <input class="form__input" type="text" id="nome" name="nome" placeholder="Seu nome" required>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="email">E-mail</label>
+            <input class="form__input" type="email" id="email" name="email" placeholder="seu@email.com" required>
+          </div>
+        </div>
+        <div class="form__group">
+          <label class="form__label" for="assunto">Assunto</label>
+          <input class="form__input" type="text" id="assunto" name="assunto" placeholder="Assunto da mensagem">
+        </div>
+        <div class="form__group">
+          <label class="form__label" for="mensagem">Mensagem</label>
+          <textarea class="form__input form__textarea" id="mensagem" name="mensagem" rows="5" placeholder="Conte-nos sobre seu projeto..." required></textarea>
+        </div>
+        <button type="submit" class="form__btn">Enviar mensagem</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- OVERLAY MENU MOBILE -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a href="https://wa.me/5511910011136?text=Olá! Gostaria de saber mais sobre os serviços da Touble Engine."
+     class="whatsapp" target="_blank" rel="noopener" aria-label="Fale pelo WhatsApp">
+    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M16.004 2.667A13.28 13.28 0 0 0 2.72 15.947a13.2 13.2 0 0 0 1.78 6.627L2.667 29.333l6.96-1.82A13.28 13.28 0 0 0 16.004 29.3c7.36 0 13.33-5.967 13.33-13.333S23.363 2.667 16.003 2.667Zm0 24.28a10.88 10.88 0 0 1-5.88-1.72l-.42-.253-4.36 1.14 1.16-4.24-.28-.44a10.84 10.84 0 0 1-1.68-5.8c0-6.013 4.893-10.907 10.913-10.907 6.014 0 10.907 4.894 10.907 10.907 0 6.02-4.893 10.913-10.36 10.313Zm5.98-8.174c-.327-.167-1.94-.96-2.24-1.067-.3-.113-.52-.167-.74.167-.22.327-.853 1.067-1.047 1.287-.193.22-.387.247-.713.08-.327-.167-1.38-.507-2.627-1.62-.973-.867-1.627-1.94-1.82-2.267-.193-.327-.02-.5.147-.667.147-.147.327-.387.493-.58.167-.193.22-.327.327-.547.113-.22.06-.413-.027-.58-.087-.167-.74-1.787-1.013-2.447-.267-.64-.54-.553-.74-.56h-.633c-.22 0-.573.08-.873.407-.3.327-1.147 1.12-1.147 2.733s1.173 3.173 1.34 3.393c.167.22 2.313 3.533 5.607 4.953.787.34 1.4.54 1.88.693.787.253 1.507.22 2.073.133.633-.093 1.94-.793 2.213-1.56.273-.767.273-1.42.193-1.56-.08-.14-.3-.22-.627-.387Z" fill="#fff"/>
+    </svg>
+  </a>
+
+  <!-- THEME SWITCHER -->
+  <button class="theme-switcher" aria-label="Trocar tema">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 0 0 20c1.1 0 2-.9 2-2 0-.5-.2-.9-.5-1.3-.3-.3-.5-.8-.5-1.2 0-1.1.9-2 2-2h2.4c3 0 5.6-2.5 5.6-5.5C23 5.6 18 2 12 2z"/><circle cx="8" cy="10" r="1.5" fill="currentColor" stroke="none"/><circle cx="12" cy="7" r="1.5" fill="currentColor" stroke="none"/><circle cx="16" cy="10" r="1.5" fill="currentColor" stroke="none"/></svg>
+  </button>
+  <div class="theme-panel">
+    <span class="theme-panel__title">Temas</span>
+    <button class="theme-option active" data-theme="floresta">
+      <span class="theme-option__dot" style="background:#4E6250;"></span> Floresta
+    </button>
+    <button class="theme-option" data-theme="oceano">
+      <span class="theme-option__dot" style="background:#3A6B8C;"></span> Oceano
+    </button>
+    <button class="theme-option" data-theme="noturno">
+      <span class="theme-option__dot" style="background:#6C5CE7;"></span> Noturno
+    </button>
+    <button class="theme-option" data-theme="aurora">
+      <span class="theme-option__dot" style="background:#00B894;"></span> Aurora
+    </button>
+    <button class="theme-option" data-theme="vulcao">
+      <span class="theme-option__dot" style="background:#C0392B;"></span> Vulcão
+    </button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <img src="assets/img/icon.svg" alt="Touble Engine">
+        <p>Solução digital para empresas que buscam inovação e resultado.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Navegação</h4>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="pages/servicos.html">Serviços</a>
+        <a href="pages/vitrine.html">Vitrine</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Touble Engine. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="CG/config.js"></script>
+  <script src="CG/theme-engine.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitrine — Touble Engine</title>
+  <meta name="description" content="Conheça os projetos desenvolvidos pela Touble Engine. Portfólio de sites, aplicativos e soluções digitais.">
+  <link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header header--page" id="header">
+    <div class="header__container">
+      <a href="../index.html" class="header__logo">
+        <img src="../assets/img/icon.svg" alt="Touble Engine">
+      </a>
+      <nav class="header__nav" id="nav">
+        <a href="../index.html#sobre">Sobre</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="vitrine.html" class="active">Vitrine</a>
+        <a href="../index.html#contato">Contato</a>
+        <a href="../index.html#contato" class="header__cta">Fale Conosco</a>
+      </nav>
+      <button class="header__toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero__content">
+      <h1 class="page-hero__title">Nossa Vitrine</h1>
+      <p class="page-hero__subtitle">Conheça alguns dos projetos que desenvolvemos.</p>
+    </div>
+  </section>
+
+  <!-- FILTROS -->
+  <section class="section">
+    <div class="section__container">
+
+      <div class="vitrine-filters reveal">
+        <button class="vitrine-filter active" data-filter="Todos">Todos</button>
+        <button class="vitrine-filter" data-filter="Website">Website</button>
+        <button class="vitrine-filter" data-filter="E-commerce">E-commerce</button>
+        <button class="vitrine-filter" data-filter="App Mobile">App Mobile</button>
+        <button class="vitrine-filter" data-filter="Marketing">Marketing</button>
+        <button class="vitrine-filter" data-filter="Design">Design</button>
+      </div>
+
+      <div class="vitrine-grid" id="vitrineGrid">
+
+        <div class="vitrine-card reveal" data-category="Website">
+          <div class="vitrine-card__thumb">
+            <div class="vitrine-card__placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/></svg>
+            </div>
+            <div class="vitrine-card__overlay">
+              <span class="vitrine-card__badge">Website</span>
+            </div>
+          </div>
+          <div class="vitrine-card__body">
+            <h3 class="vitrine-card__title">TechVerde</h3>
+            <p class="vitrine-card__desc">Site institucional completo com design moderno e sistema de blog integrado.</p>
+            <div class="vitrine-card__tags">
+              <span class="vitrine-tag">HTML/CSS</span>
+              <span class="vitrine-tag">JavaScript</span>
+              <span class="vitrine-tag">UI/UX</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="vitrine-card reveal" data-category="E-commerce">
+          <div class="vitrine-card__thumb">
+            <div class="vitrine-card__placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </div>
+            <div class="vitrine-card__overlay">
+              <span class="vitrine-card__badge">E-commerce</span>
+            </div>
+          </div>
+          <div class="vitrine-card__body">
+            <h3 class="vitrine-card__title">Studio AO</h3>
+            <p class="vitrine-card__desc">Loja virtual com sistema de pagamento integrado e dashboard administrativo.</p>
+            <div class="vitrine-card__tags">
+              <span class="vitrine-tag">React</span>
+              <span class="vitrine-tag">Node.js</span>
+              <span class="vitrine-tag">Stripe</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="vitrine-card reveal" data-category="App Mobile">
+          <div class="vitrine-card__thumb">
+            <div class="vitrine-card__placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <div class="vitrine-card__overlay">
+              <span class="vitrine-card__badge">App Mobile</span>
+            </div>
+          </div>
+          <div class="vitrine-card__body">
+            <h3 class="vitrine-card__title">DigitalFlow</h3>
+            <p class="vitrine-card__desc">Aplicativo de gestão financeira com dashboard interativo e notificações push.</p>
+            <div class="vitrine-card__tags">
+              <span class="vitrine-tag">React Native</span>
+              <span class="vitrine-tag">Firebase</span>
+              <span class="vitrine-tag">UI/UX</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="vitrine-card reveal" data-category="Marketing">
+          <div class="vitrine-card__thumb">
+            <div class="vitrine-card__placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            </div>
+            <div class="vitrine-card__overlay">
+              <span class="vitrine-card__badge">Marketing</span>
+            </div>
+          </div>
+          <div class="vitrine-card__body">
+            <h3 class="vitrine-card__title">GreenMind</h3>
+            <p class="vitrine-card__desc">Campanha digital completa com landing page, email marketing e gestão de tráfego.</p>
+            <div class="vitrine-card__tags">
+              <span class="vitrine-tag">SEO</span>
+              <span class="vitrine-tag">Google Ads</span>
+              <span class="vitrine-tag">Analytics</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="vitrine-card reveal" data-category="Website">
+          <div class="vitrine-card__thumb">
+            <div class="vitrine-card__placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div class="vitrine-card__overlay">
+              <span class="vitrine-card__badge">Website</span>
+            </div>
+          </div>
+          <div class="vitrine-card__body">
+            <h3 class="vitrine-card__title">NovaTech</h3>
+            <p class="vitrine-card__desc">Portal corporativo com área de clientes e integração com sistemas internos.</p>
+            <div class="vitrine-card__tags">
+              <span class="vitrine-tag">Next.js</span>
+              <span class="vitrine-tag">API REST</span>
+              <span class="vitrine-tag">AWS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="vitrine-card reveal" data-category="Design">
+          <div class="vitrine-card__thumb">
+            <div class="vitrine-card__placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+            </div>
+            <div class="vitrine-card__overlay">
+              <span class="vitrine-card__badge">Design</span>
+            </div>
+          </div>
+          <div class="vitrine-card__body">
+            <h3 class="vitrine-card__title">ArteLab</h3>
+            <p class="vitrine-card__desc">Identidade visual completa com brand book, papelaria e presença digital.</p>
+            <div class="vitrine-card__tags">
+              <span class="vitrine-tag">Branding</span>
+              <span class="vitrine-tag">UI/UX</span>
+              <span class="vitrine-tag">Design System</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section--dark">
+    <div class="section__container" style="text-align:center;">
+      <h2 class="section__title reveal" style="color:var(--white);">Quer ver seu projeto aqui?</h2>
+      <p class="section__subtitle reveal" style="margin:0 auto 2rem;">Entre em contato e vamos criar algo incrível juntos.</p>
+      <a href="../index.html#contato" class="hero__btn reveal">Começar Projeto</a>
+    </div>
+  </section>
+
+  <!-- OVERLAY MENU MOBILE -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <img src="../assets/img/icon.svg" alt="Touble Engine">
+        <p>Solução digital para empresas que buscam inovação e resultado.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Navegação</h4>
+        <a href="../index.html">Início</a>
+        <a href="../index.html#sobre">Sobre</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="vitrine.html">Vitrine</a>
+        <a href="../index.html#contato">Contato</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Touble Engine. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="../CG/config.js"></script>
+  <script src="../CG/theme-engine.js"></script>
+  <script src="../js/pages.js"></script>
+
+</body>
+</html>

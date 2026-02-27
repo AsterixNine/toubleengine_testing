@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Página não encontrada | Touble Engine</title>
+  <link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .error-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--midnight-pine);
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .error-page__code {
+      font-size: 8rem;
+      font-weight: 900;
+      color: var(--reed-green);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .error-page__title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 0.75rem;
+    }
+
+    .error-page__text {
+      font-size: 1rem;
+      color: var(--light-sage);
+      opacity: 0.7;
+      margin-bottom: 2.5rem;
+      max-width: 420px;
+    }
+
+    .error-page__icon {
+      width: 80px;
+      margin: 0 auto 2rem;
+      opacity: 0.3;
+    }
+
+    .error-page__btn {
+      display: inline-block;
+      background-color: var(--reed-green);
+      color: var(--white);
+      padding: 0.85rem 2.5rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .error-page__btn:hover {
+      background-color: var(--charcoal-green);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 768px) {
+      .error-page__code {
+        font-size: 5rem;
+      }
+      .error-page__title {
+        font-size: 1.3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="error-page">
+    <div>
+      <img src="../assets/img/icon.svg" alt="" class="error-page__icon">
+      <p class="error-page__code">404</p>
+      <h1 class="error-page__title">Página não encontrada</h1>
+      <p class="error-page__text">A página que você procura não existe ou foi movida. Volte para o início e continue navegando.</p>
+      <a href="../index.html" class="error-page__btn">Voltar ao início</a>
+    </div>
+  </div>
+
+</body>
+</html>
